@@ -3,4 +3,4 @@ def somarNumeros():
     num2 = float(input('Digite o segundo número: '))
 
     soma = num1 + num2
-    return soma
+    return soma + 1
